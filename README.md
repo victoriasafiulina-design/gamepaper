@@ -7,7 +7,7 @@
 
 Файлы:
 - скрипт модели (.py) — расчёты, статистика и генерация графиков
-- fig3_histology_revised.png — пространственные карты сценариев (Рис. 3)
+- Рис.3.jpg — пространственные карты сценариев (Рис. 3)
 - протокол расчётов (.txt) — вывод ансамблевых метрик и p-значений
 
 При запуске дополнительно создаются supp_fig_S2_gbase_revised.png, results_revised_ensemble.json и ensemble_raw.npz.
@@ -29,7 +29,7 @@ A 2D reaction-diffusion model of myocardial metabolic homeostasis (64x64 lattice
 
 Files:
 - simulation script (.py) — simulations, statistics, and plotting
-- fig3_histology_revised.png — spatial maps of scenarios (Fig. 3)
+- Рис.3.jpg — spatial maps of scenarios (Fig. 3)
 - simulation log (.txt) — console output of metrics and p-values
 
 Running the script also generates supp_fig_S2_gbase_revised.png, results_revised_ensemble.json, and ensemble_raw.npz.
